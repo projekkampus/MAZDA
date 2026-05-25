@@ -1,0 +1,46 @@
+<section class="space-y-20 animate-fade-in">
+    <div class="relative bg-stone-950 py-32 px-6 border-b border-stone-900 overflow-hidden min-h-[70vh] flex items-center">
+    
+    <img src="https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?w=1600" 
+         alt="Mazda Hero Background" 
+         class="absolute inset-0 w-full h-full object-cover opacity-40">
+         
+    <div class="absolute inset-0 bg-gradient-to-b from-stone-950/80 via-stone-950/40 to-stone-950"></div>
+    <div class="absolute inset-0 opacity-10 bg-[radial-gradient(#fff_1px,transparent_1px)] [background-size:24px_24px]"></div>
+    
+    <div class="max-w-4xl mx-auto text-center relative z-10 flex flex-col items-center w-full">
+        <div class="inline-flex items-center gap-2 px-3 py-1 border border-stone-800 bg-stone-900/90 text-stone-400 text-[10px] tracking-[0.2em] uppercase mb-8 backdrop-blur-sm">
+            <span class="w-1.5 h-1.5 rounded-full bg-red-600 animate-pulse"></span> Crafting Emotion
+        </div>
+        
+        <h1 class="font-heading text-4xl sm:text-6xl font-black tracking-tight text-white uppercase leading-none mb-12 drop-shadow-lg">
+            EXPERIENCE MAZDA:<br><span class="text-stone-400 font-light">THE NEW ERA</span>
+        </h1>
+        
+        <div class="flex flex-wrap justify-center gap-4 mt-4">
+            <button onclick="switchPage('models')" class="bg-white text-black px-8 py-4 text-xs font-bold uppercase tracking-[0.15em] hover:bg-stone-200 transition shadow-lg">Explore New Models</button>
+            <button onclick="switchPage('detail')" class="bg-transparent text-white border border-stone-700 px-8 py-4 text-xs font-bold uppercase tracking-[0.15em] hover:bg-stone-900 backdrop-blur-sm transition">Learn More</button>
+        </div>
+    </div>
+</div>
+
+    <div class="max-w-7xl mx-auto px-6">
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <div onclick="switchPage('detail')" class="bg-stone-900/40 border border-stone-900 p-8 hover:border-stone-800 transition cursor-pointer">
+                <div class="text-stone-400 text-xl mb-4"><i class="fa-solid fa-charging-station"></i></div>
+                <h3 class="font-heading font-bold text-xs tracking-[0.15em] uppercase text-white mb-3">Skyactiv Technology</h3>
+                <p class="text-xs text-stone-400 leading-relaxed font-light">Harmonizing driving pleasure with environmental performance.</p>
+            </div>
+            <div onclick="switchPage('detail')" class="bg-stone-900/40 border border-stone-900 p-8 hover:border-stone-800 transition cursor-pointer">
+                <div class="text-stone-400 text-xl mb-4"><i class="fa-solid fa-shield-halved"></i></div>
+                <h3 class="font-heading font-bold text-xs tracking-[0.15em] uppercase text-white mb-3">Safety Innovation</h3>
+                <p class="text-xs text-stone-400 leading-relaxed font-light">i-Activesense uses sophisticated sensors to keep you safe.</p>
+            </div>
+            <div onclick="switchPage('detail')" class="bg-stone-900/40 border border-stone-900 p-8 hover:border-stone-800 transition cursor-pointer">
+                <div class="text-stone-400 text-xl mb-4"><i class="fa-solid fa-compass-drafting"></i></div>
+                <h3 class="font-heading font-bold text-xs tracking-[0.15em] uppercase text-white mb-3">Design Philosophy</h3>
+                <p class="text-xs text-stone-400 leading-relaxed font-light">Kodo: The "Soul of Motion" captures living energy.</p>
+            </div>
+        </div>
+    </div>
+</section>

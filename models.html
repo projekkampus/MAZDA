@@ -1,0 +1,28 @@
+<section class="max-w-7xl mx-auto px-6 mt-12">
+    <div class="flex flex-col lg:flex-row gap-10">
+        <aside class="w-full lg:w-64 bg-stone-900/30 border border-stone-900 p-6 h-fit">
+            <h2 class="font-heading font-bold text-xs uppercase tracking-[0.2em] text-white border-b border-stone-800 pb-3 mb-6">Filters</h2>
+            <div class="mb-8">
+                <label class="block font-bold text-[10px] tracking-wider uppercase text-stone-400 mb-3">Vehicle Type</label>
+                <div class="space-y-2.5 text-xs font-light text-stone-300">
+                    <label class="flex items-center gap-3 cursor-pointer">
+                        <input type="checkbox" value="suv" onchange="filterCars()" class="filter-type accent-white w-4 h-4 bg-stone-950 border-stone-800"> SUV / Crossover
+                    </label>
+                    <label class="flex items-center gap-3 cursor-pointer">
+                        <input type="checkbox" value="sedan" onchange="filterCars()" class="filter-type accent-white w-4 h-4 bg-stone-950 border-stone-800"> Sedan / Hatchback
+                    </label>
+                    <label class="flex items-center gap-3 cursor-pointer">
+                        <input type="checkbox" value="sports" onchange="filterCars()" class="filter-type accent-white w-4 h-4 bg-stone-950 border-stone-800"> Sports Car
+                    </label>
+                </div>
+            </div>
+        </aside>
+
+        <div class="flex-grow">
+            <div class="flex justify-between items-center mb-6">
+                <span id="models-count" class="text-xs text-stone-500 font-medium tracking-wide">0 Models Available</span>
+            </div>
+            <div id="car-grid-container" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+        </div>
+    </div>
+</section>
